@@ -1,0 +1,185 @@
+ID,Fecha,Coordenadas,Tamaño (b x L x h),barrio,Material,Observaciones,Dirección,Foto
+1.001,01/06/2025,"4.730298, -74.256599",,,concreto,levantado
+1.002,03/06/2025,"4.730309, -74.256609",2x2x.2,,concreto,levantado
+1.003,03/06/2025,"4.7295294, -74.2667507",7x.5x.2,,concreto,levantado
+1.004,03/06/2025,"4.7308486, -74.2515928",7x20x.3,,Afirmado,levantado
+1.005,03/06/2025,"4.7296951, -74.2640604",1x1x.10,,Asfalto,levantado
+1.006,03/06/2025,"4.7277121, -74.2567038",100x3x.12,,Asfalto,levantado
+1.007,05/06/2025,"4.7289149, -74.2555005",6x40,,Asfalto,levantado
+1.008,05/06/2025,"4.7332901, -74.2537949",,,Asfalto,levantado
+1.009,05/06/2025,"4.7363350, -74.2557462",1x1,,Asfalto,levantado
+1.010,05/06/2025,"4.7370066, -74.2564922",7x60,,Asfalto,levantado
+1.011,05/06/2025,"4.7392059, -74.2544122",,,Asfalto,levantado
+1.012,05/06/2025,"4.7424687, -74.2577314",,,Asfalto,levantado
+1.013,05/06/2025,"4.7417984, -74.2661455",,,Asfalto,levantado
+1.014,05/06/2025,"4.7418148, -74.2663825",,,Asfalto,levantado
+1.015,05/06/2025,"4.7429321, -74.2668197",,,Asfalto,levantado
+1.016,05/06/2025,"4.7336266, -74.2776582",,,Asfalto,levantado
+1.017,05/06/2025,"4.7354563, -74.2707689",Toda la cuadra,,Asfalto,levantado
+1.018,05/06/2025,"4.7339453, -74.2690396",Toda la cuadra,,Asfalto,levantado
+1.019,05/06/2025,"4.7317979, -74.2663822",,,Asfalto,levantado
+1.020,06/06/2025,"4.7282577, -74.2633664",Toda la calle,,Asfalto,levantado
+1.021,05/08/2025,"4.742141, -74.266681","1,4 x 1,9",,Asfalto,levantado
+1.022,05/08/2025,"4.741807, -74.266339","0,7 x 0,6",,Asfalto,levantado
+1.023,05/08/2025,"4.741729, -74.266332","1,1 x 1,8 + 0,4 x 0,9",,Asfalto,levantado
+1.024,05/08/2025,"4.741837, -74.266310","0,45 x 0,70",,Asfalto,levantado
+1.025,05/08/2025,"4.741839, -74.266366","2,6 x 1,3.  +. 1,3 x 0,8",,Asfalto,levantado
+1.026,05/08/2025,"4.741784, -74.266440","0,9 x 0,9",,Asfalto,levantado
+1,01/04/2025,"4.729700, -74.256205",,Bosques de Madrid,,municipio,Calle 11 # 1B-35," "
+2,01/04/2025,"4.729865, -74.256498",,Bosques de Madrid,,municipio,Calle 11 # 1B
+3,01/04/2025,"4.725773, -74.269605",,Cerezos 1,,municipio,Cra 2 #2-09S
+4,01/04/2025,"4.725593, -74.269883",,Cerezos 1,,municipio,Calle 3 Sur #2-02
+5,01/04/2025,"4.724201, -74.268493",,Cerezos 1,,municipio,Calle 2A sur #1-19
+6,01/04/2025,"4.725978, -74.268058",,Cerezos 1,,municipio,Cra 2 - Calle 1
+7,01/04/2025,"4.737513, -74.265915",,Echavarría,,municipio,Cra 11 #8H
+8,01/04/2025,"4.736755, -74.265738",,Echavarría,,municipio,Calle 9 #10
+9,01/04/2025,"4.736993, -74.266191",,Echavarría,,municipio,Cra 11 #9
+10,01/04/2025,"4.737330, -74.266017",,Echavarría,,municipio,Cra 11 #9-23
+11,01/04/2025,"4.737899, -74.265768",,Echavarría,,municipio,Calle 10 #11-06
+12,01/04/2025,"4.738215, -74.265586",,Echavarría,,municipio,Calle 10 #11
+13,01/04/2025,"4.739016, -74.265198",,Echavarría,,municipio,Calle 11 #11
+14,01/04/2025,"4.739635, -74.263273",,ESCALLÓN,,municipio,Cra 10 #14
+15,01/04/2025,"4.739155, -74.262578",,ESCALLÓN,,municipio,Calle 14 #9
+16,01/04/2025,"4.739795, -74.263497",,ESCALLÓN,,municipio,Calle 14
+17,01/04/2025,"4.738908, -74.262761",,ESCALLÓN,,municipio,Cra 9na
+18,01/04/2025,"4.739605, -74.263889",,ESCALLÓN,,municipio,Cra 10
+19,01/04/2025,"4.727861, -74.267772",,Jazmines,,municipio,Cra 4A #1A
+20,01/04/2025,"4.733648, -74.258798",,La Española,,municipio,Calle 12 entre 3 y 5
+21,01/04/2025,"4.733756, -74.257639",,La Española,,municipio,Calle 13#3-30
+22,01/04/2025,"4.733756, -74.257639",,La Española,,municipio,Calle 13#3-30
+23,01/04/2025,"4.733756, -74.257639",,La Española,,municipio,Calle 13#3-30
+24,01/04/2025,"4.733408, -74.257577",,La Española - Nuevo Milenio,,municipio,Cra 3 #12-91
+25,01/04/2025,"4.733650, -74.258609",,La Española - Nuevo Milenio,,municipio,Calle 12 #3a
+26,01/04/2025,"4.736384, -74.257879",,La Huerta,,municipio,Cra 15 #6A-13
+27,01/04/2025,"4.736639, -74.257669",,La Huerta,,municipio,Cra 15 #6-06
+28,01/04/2025,"4.733442, -74.259785",,La Magnolia,,municipio,Cra 4 #11
+29,01/04/2025,"4.734417, -74.260385",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+30,01/04/2025,"4.734299, -74.260306",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+31,01/04/2025,"4.734196, -74.260254",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+32,01/04/2025,"4.734072, -74.260187",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+33,01/04/2025,"4.733954, -74.260117",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+34,01/04/2025,"4.733811, -74.260026",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+35,01/04/2025,"4.733487, -74.259809",,La Magnolia,,municipio,Calle 11 entre cra 4 y 6
+36,01/04/2025,"4.733926, -74.258965",,La Magnolia,,municipio,Calle 12 Cra 4
+37,01/04/2025,"4.729046, -74.255649",,Las Palmas,,municipio,Calle 9 #1A-72 ESTE
+38,01/04/2025,"4.728686, -74.255337",,Las Palmas,,municipio,Calle 9 #2E-50
+39,01/04/2025,"4.724790, -74.268661",,Loreto 1,,municipio,Cra 2 #1C-04
+40,01/04/2025,"4.725874, -74.268201",,Loreto 1,,municipio,Cra 2 #1B-13
+41,01/04/2025,"4.727685, -74.268031",,Lucitania,,municipio,Cra 4 #1
+42,01/04/2025,"4.730559, -74.256724",,El Porvenir,,municipio,Calle 11 #1A
+43,01/04/2025,"4.730805, -74.256864",,El Porvenir,,municipio,Calle 11 #1
+44,01/04/2025,"4.730805, -74.256864",,El Porvenir,,municipio,Calle 11 #1
+45,01/04/2025,"4.730805, -74.256864",,El Porvenir,,municipio,Calle 11 #1
+46,01/04/2025,"4.730493, -74.256697",,El Porvenir,,municipio,Calle 11 #1-04 Este
+47,01/04/2025,"4.729699, -74.277126",,San Bernardo,,municipio,Cra 20 #4 Sur
+48,01/04/2025,"4.729773, -74.277320",,San Bernardo,,municipio,Calle 4 #20-13 Sur
+49,01/04/2025,"4.730289, -74.278632",,San Bernardo,,municipio,Calle 4 #21-15 Sur
+50,01/04/2025,"4.730661, -74.263618",,San Francisco,,municipio,Calle 5 #4
+51,01/04/2025,"4.730661, -74.263618",,San Francisco,,municipio,Calle 5 #4
+52,01/04/2025,"4.730661, -74.263618",,San Francisco,,municipio,Calle 5 #4
+53,01/04/2025,"4.730661, -74.263618",,San Francisco,,municipio,Calle 5 #4
+54,01/04/2025,"4.730188, -74.263364",,San Francisco,,municipio,Calle 5 #3-40
+55,01/04/2025,"4.730188, -74.263364",,San Francisco,,municipio,Calle 5 #3-40
+56,01/04/2025,"4.729904, -74.263211",,San Francisco,,municipio,Calle 5 #3-26
+57,01/04/2025,"4.729711, -74.263127",,San Francisco,,municipio,Calle 5 #3
+58,01/04/2025,"4.729794, -74.262995",,San Francisco,,municipio,Cra 3 #5
+59,01/04/2025,"4.729620, -74.263283",,San Francisco,,municipio,Cra 3 #4-74
+60,01/04/2025,"4.729494, -74.263527",,San Francisco,,municipio,Cra 3 #4-38
+61,01/04/2025,"4.729443, -74.263628",,San Francisco,,municipio,Cra 3 #4-22
+62,01/04/2025,"4.729421, -74.263902",,San Francisco,,municipio,Calle 4 #3
+63,01/04/2025,"4.729421, -74.263902",,San Francisco,,municipio,Calle 4 #3
+64,01/04/2025,"4.729421, -74.263902",,San Francisco,,municipio,Calle 4 #3
+65,01/04/2025,"4.728977, -74.264481",,San Francisco,,municipio,Cra 3 #3
+66,01/04/2025,"4.728977, -74.264481",,San Francisco,,municipio,Cra 3 #3
+67,01/04/2025,"4.728977, -74.264481",,San Francisco,,municipio,Cra 2 #3
+68,01/04/2025,"4.729426, -74.262065",,San Francisco,,municipio,Calle 6 con cra 2
+69,01/04/2025,"4.730124, -74.262387",,San Francisco,,municipio,Calle 6 con cra 3
+70,01/04/2025,"4.727722, -74.262162",,San Francisco,,municipio,Cra 5 con cra 1
+71,01/04/2025,"4.729098, -74.262715",,San Francisco,,municipio,Cra 2 #5-14
+72,01/04/2025,"4.731179, -74.265500",,San Luis,,municipio,Cra 6 calle 3a
+73,01/04/2025,"4.734230, -74.267115",,San Luis,,municipio,Calle 6b con cra 1a
+74,01/04/2025,"4.734230, -74.267115",,San Luis,,municipio,Calle 6b con cra 10
+75,01/04/2025,"4.734230, -74.267115",,San Luis,,municipio,Calle con cra 10b
+76,01/04/2025,"4.734269, -74.257054",,Santa Matilde,,municipio,Calle 14 #3A
+77,01/04/2025,"4.735500, -74.257233",,Santa Matilde,,municipio,Cra 5 #14-45
+78,01/04/2025,"4.735500, -74.257233",,Santa Matilde,,municipio,Cra 5 #14-45
+79,01/04/2025,"4.734210, -74.268950",,Serrezuela,,municipio,Cra 13 #6
+80,01/04/2025,"4.731872, -74.277764",,Sosiego,,municipio,Cra 21 #1-05
+81,01/04/2025,"4.732022, -74.277712",,Sosiego,,municipio,Cra 21 #1-17
+82,01/04/2025,"4.732195, -74.277625",,Sosiego,,municipio,Cra 21 #1-44
+83,01/04/2025,"4.732705, -74.277432",,Sosiego,,municipio,Cra 21 #2
+84,01/04/2025,"4.735270, -74.276295",,Sosiego,,municipio,Cra 21 #5-84
+85,01/04/2025,"4.735814, -74.276277",,Sosiego,,municipio,Calle 6 #21
+86,01/04/2025,"4.736746, -74.274667",,Sosiego,,municipio,Cra 20
+87,01/04/2025,"4.736105, -74.274901",,Sosiego,,municipio,Cra 20 Calle 6a
+88,01/04/2025,"4.736105, -74.274901",,Sosiego,,municipio,Cra 20 Calle 6a
+89,01/04/2025,"4.735871, -74.274965",,Sosiego,,municipio,Cra 20 Calle 6
+90,01/04/2025,"4.735694, -74.275022",,Sosiego,,municipio,Cra 20 Calle 5D
+91,01/04/2025,"4.735694, -74.275022",,Sosiego,,municipio,Cra 20 Calle 5D
+92,01/04/2025,"4.735397, -74.275141",,Sosiego,,municipio,Cra 20 Calle 5C
+93,01/04/2025,"4.734619, -74.275401",,Sosiego,,municipio,Cra 20 Calle 5
+94,01/04/2025,"4.733767, -74.275722",,Sosiego,,municipio,Cra 20 Calle 4
+95,01/04/2025,"4.733767, -74.275722",,Sosiego,,municipio,Cra 20 Calle 4
+96,01/04/2025,"4.733767, -74.275722",,Sosiego,,municipio,Cra 20 Calle 4
+97,01/04/2025,"4.733767, -74.275722",,Sosiego,,municipio,Cra 20 Calle 4
+98,01/04/2025,"4.734107, -74.275586",,Sosiego,,municipio,Cra 20 Calle 3D
+99,01/04/2025,"4.734107, -74.275586",,Sosiego,,municipio,Cra 20 Calle 3D
+100,01/04/2025,"4.733209, -74.275802",,Sosiego,,municipio,Cra 20 Calle 3A
+101,01/04/2025,"4.733209, -74.275802",,Sosiego,,municipio,Cra 20 Calle 3A
+102,01/04/2025,"4.733209, -74.275802",,Sosiego,,municipio,Cra 20 Calle 3A
+103,01/04/2025,"4.732186, -74.276244",,Sosiego,,municipio,Cra 20 Calle 2
+104,01/04/2025,"4.731820, -74.276371",,Sosiego,,municipio,Cra 20 Calle 1
+105,01/04/2025,"4.731820, -74.276371",,Sosiego,,municipio,Cra 20 Calle 1
+106,01/04/2025,"4.733394, -74.258922",,Urbanización El Porvenir,,municipio,Cra 3B #11C-05
+1.027,03/09/2025,"4.726941, -74.065072",2x2,Colina,Asfalto,levantado,,HUECOS_Images/1027.Foto.161605.jpg
+1.028,05/09/2025,"4.722378, -74.248537",1 x 1,Reserva madrid,Asfalto,levantado,,HUECOS_Images/1028.Foto.160946.jpg
+1.029,05/09/2025,"4.722871, -74.248262",5 x 5,Reserva madrid,Asfalto,levantado,,HUECOS_Images/1029.Foto.160951.jpg
+1.030,05/09/2025,"4.724838, -74.270118",1 x 1,Triunfo,Asfalto,levantado,,HUECOS_Images/1030.Foto.162241.jpg
+1.031,05/09/2025,"4.724368, -74.270219",2 x 7,Triunfo,Asfalto,levantado,,HUECOS_Images/1031.Foto.162407.jpg
+1.032,05/09/2025,"4.724187, -74.270302",2 x 2,El triunfo,Asfalto,levantado,,HUECOS_Images/1032.Foto.162508.jpg
+1.033,05/09/2025,"4.724001, -74.270534",4 x 2,Triunfo,,levantado,,HUECOS_Images/1033.Foto.164112.jpg
+1.034,05/09/2025,"4.722431, -74.270106",2 x 2,Cerezos 2,Asfalto,levantado,,HUECOS_Images/1034.Foto.164118.jpg
+1.035,05/09/2025,"4.722744, -74.270293",1 x 1,Cerezos 2,Asfalto,levantado,,HUECOS_Images/1035.Foto.164217.jpg
+1.036,05/09/2025,"4.722953, -74.270403",1.5 x 1.5,Cerezos 2,Asfalto,levantado,,HUECOS_Images/1036.Foto.164221.jpg
+1.037,05/09/2025,"4.723943, -74.268489",2 x1,Loreto 1,Asfalto,levantado,,HUECOS_Images/1037.Foto.165944.jpg
+1.038,05/09/2025,"4.723149, -74.269727",1 x1,Triunfo y loreto 1,Asfalto,levantado,,HUECOS_Images/1038.Foto.170159.jpg
+1.039,05/09/2025,"4.723536, -74.269978",2 x 1,Nuestra sra loreto,Asfalto,levantado,,HUECOS_Images/1039.Foto.170255.jpg
+1.040,05/09/2025,"4.723784, -74.270090",2 x 2,Triunfo,Asfalto,levantado,,HUECOS_Images/1040.Foto.170504.jpg
+1.041,05/09/2025,"4.723724, -74.270092",1 x 1,El triunfo,Asfalto,levantado,,HUECOS_Images/1041.Foto.170555.jpg
+1.042,05/09/2025,"4.724311, -74.269790",2 x 2,Nuestra sra del lorero,Asfalto,levantado,,HUECOS_Images/1042.Foto.170650.jpg
+1.043,05/09/2025,"4.725065, -74.269316",1 x 2,Loreto 1,Asfalto,levantado,,HUECOS_Images/1043.Foto.171134.jpg
+1.044,05/09/2025,"4.725199, -74.269137",3 x 3,Loreto,Asfalto,levantado,,HUECOS_Images/1044.Foto.171336.jpg
+1.045,05/09/2025,"4.725083, -74.269101",2 x 2,,Asfalto,levantado,,HUECOS_Images/1045.Foto.171540.jpg
+1.046,05/09/2025,"4.725064, -74.269044",5 x 1,,Asfalto,levantado,,HUECOS_Images/1046.Foto.171718.jpg
+1.047,05/09/2025,"4.724944, -74.269042",2x2,,Asfalto,levantado,,HUECOS_Images/1047.Foto.171759.jpg
+1.048,05/09/2025,"4.725466, -74.268792",2 x 2,Loreto,Asfalto,levantado,,HUECOS_Images/1048.Foto.174800.jpg
+1.049,05/09/2025,"4.725875, -74.268490",10x10,Loreto 2,Asfalto,levantado,,HUECOS_Images/1049.Foto.175802.jpg
+1.050,05/09/2025,"4.727431, -74.268408",2 x1,Boulevard,Asfalto,levantado,,HUECOS_Images/1050.Foto.181413.jpg
+1.051,05/09/2025,"4.727557, -74.266920",3x 4,Jazmines,,levantado,,HUECOS_Images/1051.Foto.181837.jpg
+107,05/09/2025,"4.727350, -74.266941",1 x 10,Jazmines,Asfalto,,,HUECOS_Images/107.Foto.181947.jpg
+1.052,05/09/2025,"4.728042, -74.264582",1 x 1,Hermandades del trabajo,Concreto,levantado,,HUECOS_Images/1052.Foto.182704.jpg
+1.053,05/09/2025,"4.735157, -74.277438",1 x 2,Sosiego,Asfalto,levantado,,HUECOS_Images/1053.Foto.220546.jpg
+1.054,05/09/2025,"4.734245, -74.277931",2 x 2,Sosiego,Asfalto,levantado,,HUECOS_Images/1054.Foto.220727.jpg
+1.055,05/09/2025,"4.733749, -74.278228",4 x 1,Sosiego,Asfalto,levantado,,HUECOS_Images/1055.Foto.221141.jpg
+1.056,05/09/2025,"4.732392, -74.278614",20 x 2,Sosiego,Asfalto,levantado,,HUECOS_Images/1056.Foto.221341.jpg
+1.057,05/09/2025,"4.731958, -74.277755",15 x 3,Sosiego,Asfalto,levantado,,HUECOS_Images/1057.Foto.221613.jpg
+1.058,05/09/2025,"4.732203, -74.277629",Toda la cuadra,Sosiego,Asfalto,levantado,,HUECOS_Images/1058.Foto.221814.jpg
+1.059,05/09/2025,"4.733180, -74.278408",10 x 2,Sosiego,Asfalto,levantado,,HUECOS_Images/1059.Foto.221822.jpg
+1.060,05/09/2025,"4.731078, -74.279523",2 x 1,Sosiego,Asfalto,levantado,,HUECOS_Images/1060.Foto.221901.jpg
+1.061,05/09/2025,"4.730225, -74.280306",4 x 4,Sosiego,Asfalto,levantado,,HUECOS_Images/1061.Foto.222149.jpg
+1.062,05/09/2025,"4.731414, -74.280104",10 x 2,Sosiego,Asfalto,levantado,,HUECOS_Images/1062.Foto.222348.jpg
+1.063,05/09/2025,"4.731436, -74.282323",2 x 2,Prosperidad,Asfalto,levantado,,HUECOS_Images/1063.Foto.222713.jpg
+1.064,24/10/2025,"4.739942, -74.263760",1x2x.15,Amparito,Asfalto,levantado,,HUECOS_Images/1064.Foto.150614.jpg
+1.065,24/10/2025,"4.739962, -74.263878",2x1.3x.15,Amparito,Asfalto,levantado,,HUECOS_Images/1065.Foto.150806.jpg
+1.066,24/10/2025,"4.739941, -74.263887",2.5x2.3x.15,,Asfalto,levantado,,HUECOS_Images/1066.Foto.151059.jpg
+1.067,24/10/2025,"4.740056, -74.263964",10x1.1x.15,,Asfalto,levantado,,HUECOS_Images/1067.Foto.151427.jpg
+1.068,24/10/2025,"4.739969, -74.263980",1.8x1.8x.15,,Asfalto,levantado,,HUECOS_Images/1068.Foto.151525.jpg
+1.069,24/10/2025,"4.739988, -74.263985",2.3x3.4x.15,Amparito,Asfalto,levantado,,HUECOS_Images/1069.Foto.151928.jpg
+1.070,24/10/2025,"4.740005, -74.264102",3x1x.15,,Asfalto,levantado,,HUECOS_Images/1070.Foto.153104.jpg
+1.071,24/10/2025,"4.737242, -74.254323",7x2.2x.15,Villas de Alcalá,Asfalto,levantado,,HUECOS_Images/1071.Foto.155147.jpg
+1.072,24/10/2025,"4.738224, -74.255052",2.3x2.4x.15,Kennedy,Concreto,levantado,,HUECOS_Images/1072.Foto.161548.jpg
+1.073,24/10/2025,"4.738174, -74.254987",1.5x1.5x.15,Kennedy,Concreto,levantado,,HUECOS_Images/1073.Foto.161912.jpg
+1.074,24/10/2025,"4.738404, -74.255219",2x2x.15,,Asfalto,levantado,,HUECOS_Images/1074.Foto.162508.jpg
+1.075,24/10/2025,"4.733235, -74.245812",4.5x2.1x.3 + 1.2x4.1x.15,,Asfalto,levantado,,HUECOS_Images/1075.Foto.170721.jpg
+1.076,24/10/2025,"4.733045, -74.246037",5.2x1.0x.15,,Asfalto,levantado,,HUECOS_Images/1076.Foto.170919.jpg
+1.077,24/10/2025,"4.732780, -74.246825",1.6x1.5x.15,,Asfalto,levantado,,HUECOS_Images/1077.Foto.171215.jpg
